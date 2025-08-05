@@ -1,0 +1,35 @@
+     <!DOCTYPE html>
+     <html lang="en">
+     <head>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <link rel="stylesheet" href="styles.css">
+         <title>Landing Page</title>
+     </head>
+     <body>
+         <header>
+             <h1>Your Compelling Headline</h1>
+             <p>Your subheadline goes here.</p>
+             <a href="#cta" class="cta-button">Get Started</a>
+         </header>
+         <section id="features">
+             <h2>Features</h2>
+             <div class="feature">
+                 <h3>Feature 1</h3>
+                 <p>Description of feature 1.</p>
+             </div>
+             <div class="feature">
+                 <h3>Feature 2</h3>
+                 <p>Description of feature 2.</p>
+             </div>
+         </section>
+         <section id="testimonials">
+             <h2>What Our Users Say</h2>
+             <blockquote>"This is a testimonial."</blockquote>
+         </section>
+         <footer>
+             <p>&copy; 2023 Your Company. All rights reserved.</p>
+         </footer>
+         <script src="script.js"></script>
+     </body>
+     </html>
